@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Order delicious pizza, kebabs, burgers and grilled dishes from Haugli Pizza & Grill in Brandbu, Norway. Enjoy fresh ingredients, takeaway, home delivery and great food for the whole family.">
+    <meta name="keywords"
+        content="Haugli Pizza, Haugli Pizza Grill, pizza Brandbu, restaurant Brandbu Norway, kebab Brandbu, burger restaurant Brandbu, grill food Norway, takeaway Brandbu, food delivery Brandbu, pizza delivery Norway, fast food Brandbu, family restaurant Norway, Storlinna 78 Brandbu, Norwegian pizza restaurant">
+    <title>Jafs Haugli Pizza</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #000;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: min(1180px, 92%);
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 3rem;
+            color: #f59e00;
+            margin-bottom: 40px;
+            font-weight: 800;
+        }
+
+        /* HEADER */
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 999;
+            background: #e69100;
+            padding: 14px 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            background: #111;
+            border: 4px solid #ffcc00;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 14px;
+            line-height: 1.1;
+            text-align: center;
+            color: #ffcc00;
+            transform: rotate(-10deg);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 34px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #fff;
+            font-weight: 500;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0;
+            height: 2px;
+            background: #fff;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+
+        .language-switcher {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 8px 14px;
+            border-radius: 50px;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .language-switcher a {
+            transition: 0.3s ease;
+            font-weight: 700;
+        }
+
+        .active-lang {
+            opacity: 1;
+            color: #fff;
+        }
+
+        .inactive-lang {
+            opacity: 0.55;
+            color: #f3f3f3;
+        }
+
+        .language-switcher a::after {
+            display: none !important;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .reserve-btn {
+            background: #85c51f;
+            color: #fff;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .reserve-btn:hover {
+            background: #6aab08;
+            /* box-shadow: 0 18px 35px rgba(0, 0, 0, 0.28);
+            letter-spacing: 0.5px; */
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 100vh;
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+                url('/JAFS\ Haugli\ Pizza/images/hero.jpg') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 140px 20px 100px;
+        }
+
+        .hero-content h1 {
+            font-size: 5rem;
+            color: #f59e00;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            max-width: 760px;
+            margin: auto;
+            line-height: 1.9;
+            color: #e8e8e8;
+            margin-bottom: 35px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 14px 30px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: 0.3s;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-primary {
+            background: #85c51f;
+            color: #fff;
+        }
+
+        .btn-secondary {
+            border: 2px solid #85c51f;
+            color: #fff;
+        }
+
+        /* .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 35px rgba(0, 0, 0, 0.35);
+            letter-spacing: 0.5px;
+        }  */
+
+        .btn-primary:hover {
+            background: #6fa51a;
+        }
+
+        .btn-secondary:hover {
+            background: #85c51f;
+            color: #fff;
+        }
+
+        /* ABOUT */
+
+        .about {
+            padding: 100px 0;
+            background: #000;
+        }
+
+        .about-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-img img {
+            border-radius: 24px;
+            height: 100%;
+            object-fit: cover;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .about-text h3 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+             line-height: 35px;
+             color: #d7d7d7;
+             font-size: 17px;
+        }
+
+        /* MENU */
+
+        .menu-section {
+            background: #f4f4f4;
+            padding: 100px 0;
+            color: #111827;
+        }
+
+        .menu-section .section-title {
+            color: #111827;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: 0.35s;
+            border: 1px solid #d7ebb1;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            height: 240px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h4 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            color: #666;
+            line-height: 1.7;
+            font-size: 0.92rem;
+            margin-bottom: 20px;
+        }
+
+        .order-btn {
+            background: #85c51f;
+            color: #fff;
+            padding: 10px 18px;
+            border-radius: 8px;
+            display: inline-block;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .order-btn:hover {
+            transform: translateY(-5px) scale(1.03);
+            background: #648f15;
+            box-shadow: 0 18px 35px rgba(0, 0, 0, 0.25);
+            letter-spacing: 0.5px;
+        }
+
+        .full-menu {
+            text-align: center;
+            margin-top: 45px;
+        }
+
+        .full-menu a {
+            display: inline-block;
+            padding: 14px 30px;
+            border: 2px solid #85c51f;
+            border-radius: 10px;
+            color: #85c51f;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .full-menu a:hover {
+            background: #85c51f;
+            color: #fff;
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0 18px 35px rgba(0, 0, 0, 0.25);
+            letter-spacing: 0.5px;
+        }
+
+        /* CONTACT */
+
+        .contact {
+            padding: 100px 0;
+            background: #000;
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+
+        .contact-box {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 12px;
+            background: #85c51f;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .contact-box h4 {
+            margin-bottom: 6px;
+            font-size: 1.1rem;
+        }
+
+        .contact-box p {
+            color: #ddd;
+            line-height: 1.8;
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 420px;
+            border: 0;
+            border-radius: 18px;
+        }
+
+        /* HOURS */
+
+        .hours {
+            padding: 100px 0;
+            background: #f4f4f4;
+            color: #111827;
+        }
+
+        .hours-card {
+            max-width: 720px;
+            margin: auto;
+            background: #fff;
+            border-radius: 16px;
+            padding: 25px;
+            border: 2px solid #f0b25a;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+        }
+
+        .hour-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 18px 20px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .hour-row.active {
+            background: #e69100;
+            color: #fff;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #020202;
+            padding: 80px 0 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-col h4 {
+            margin-bottom: 22px;
+            font-size: 1.1rem;
+        }
+
+        .footer-col a,
+        .footer-col p {
+            display: block;
+            margin-bottom: 12px;
+            color: #bbb;
+            transition: 0.3s ease;
+        }
+
+        .footer-col a:hover {
+            color: #fff;
+            transform: translateX(5px);
+        }
+
+        .contact-box a {
+            color: #ddd;
+            transition: 0.3s ease;
+        }
+
+        .contact-box a:hover {
+            color: #85c51f;
+        }
+
+        .store-buttons {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-top: 18px;
+        }
+
+        .store-buttons img {
+            width: 140px;
+            border-radius: 10px;
+        }
+
+        .copyright {
+            text-align: center;
+            color: #888;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 20px;
+        }
+        .copyright span:hover {
+            color: #e69100;
+        }
+
+        /* ANIMATION */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(80px);
+            transition: all 1s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:1100px) {
+            .menu-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero-content h1 {
+                font-size: 4rem;
+            }
+        }
+
+        @media(max-width:900px){
+             .header-right {
+                margin-left: auto;
+            }
+
+             .language-switcher {
+                padding: 6px 12px;
+                font-size: 14px;
+             } 
+            
+             .about-wrapper,
+            .contact-wrapper,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: #d88700;
+                flex-direction: column;
+                padding: 30px 0;
+                display: none;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .reserve-btn {
+                display: none;
+            }
+
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+
+            .section-title {
+                font-size: 2.4rem;
+            }
+        }
+
+        @media(max-width:650px) {
+
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding-top: 160px;
+            }
+
+            .hero-content h1 {
+                font-size: 2.4rem;
+            }
+
+            .hero-content p {
+                font-size: 0.95rem;
+            }
+
+            .about-text h3 {
+                font-size: 2rem;
+            }
+
+            .hour-row {
+                font-size: 0.92rem;
+            }
+        }
+
+        .logo img {
+            height: 70px;
+            /* adjust as needed */
+            width: auto;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <div class="container">
+
+            <nav>
+
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="images/logo.png" alt="Haugli Jafs Logo">
+                    </a>
+                </div>
+
+                <div class="nav-links" id="navLinks">
+
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#contact">Contact Us</a>
+
+                    <a href="https://hauglipizza.no/placeorder/en/porder/1131/jafs-haugli-pizza?pickup=active" target="_blank">
+                        Takeaway
+                    </a>
+
+                    <a href="https://hauglipizza.no/placeorder/en/porder/1131/jafs-haugli-pizza?dine-in=active" target="_blank">
+                        Dine In
+                    </a>
+
+                    <a href="https://hauglipizza.no/placeorder/en/porder/1131/jafs-haugli-pizza?delivery=active" target="_blank">
+                        Delivery
+                    </a>
+
+                </div>
+
+                <div class="header-right">
+
+                    <div class="language-switcher">
+                        <a href="index.html" class="inactive-lang">NO</a>
+                        <span>|</span>
+                        <a href="index-en.html" class="active-lang">EN</a>
+                    </div>
+
+                    <a href="https://hauglipizza.no/placeorder/en/porder/1131/jafs-haugli-pizza/cart?booktable=active"
+                        class="reserve-btn" target="_blank">
+                        RESERVE TABLE
+                    </a>
+
+                </div>
+
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content reveal">
+
+            <h1>JAFS HAUGLI PIZZA</h1>
+
+            <p>
+                Fresh flavors, warm hospitality, and unforgettable taste —
+                bringing friends and families together over every perfectly prepared bite.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="https://hauglipizza.no/placeorder/en/porder/1131/jafs-haugli-pizza?pickup=active"
+                    class="btn btn-primary" target="_blank">
+                    Order Now
+                </a>
+
+                <a href="https://hauglipizza.no/placeorder/en/porder/1131/jafs-haugli-pizza/cart?booktable=active"
+                    class="btn btn-secondary" target="_blank">
+                    Reserve Table
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+
+        <div class="container">
+
+            <h2 class="section-title reveal">About Restaurant</h2>
+
+            <div class="about-wrapper">
+
+                <div class="about-img reveal">
+
+                    <img src="/JAFS Haugli Pizza/images/about.webp "
+                        alt="Restaurant">
+
+                </div>
+
+                <div class="about-text reveal">
+
+                    <h3>Welcome to Jafs Haugli Pizza</h3>
+
+                    <p>
+                        At Jafs Haugli Pizza every meal is prepared with a passion for flavour and quality. Located in the heart of Brandbu, our restaurant brings together classic favourites and diverse tastes to suit every appetite. From freshly baked pizzas with perfectly melted cheese to hearty kebabs and grilled specialties, each dish is made using carefully selected ingredients. Our menu also features rich, spice-inspired options that add a unique twist to traditional comfort food. We focus on generous portions, friendly service, and a welcoming atmosphere for families and friends alike. Whether you’re stopping by for a quick bite, takeaway, or a relaxed meal with loved ones, Haugli Pizza & Grill promises a satisfying dining experience every time.We are committed to maintaining high standards of freshness and hygiene, ensuring every order is served hot and delicious. With convenient ordering options and a dedication to customer satisfaction, we aim to make every visit enjoyable, comfortable, and memorable for our valued guests.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MENU -->
+
+    <section class="menu-section" id="menu">
+
+        <div class="container">
+
+            <h2 class="section-title reveal">Menu</h2>
+
+            <div class="menu-grid">
+
+                <div class="card reveal">
+
+                    <img src="images/pizza.jpeg" alt="Burger">
+
+                    <div class="card-content">
+
+                        <h4>Grand Supreme</h4>
+
+                        <p>Pizza loaded with premium meats, fresh vegetables, and melted cheese.</p>
+
+                        <a href="https://hauglipizza.no/placeorder/en/porder/1131/jafs-haugli-pizza?pickup=active" target="_blank"
+                            class="order-btn">
+                            Order Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="card reveal">
+
+                    <img src="images/hamburger.jpeg" alt="Falafel">
+
+                    <div class="card-content">
+
+                        <h4>Hamburger</h4>
+
+                        <p>Classic juicy beef burger served with fresh toppings and crispy fries.</p>
+
+                        <a href="https://hauglipizza.no/placeorder/en/porder/1131/jafs-haugli-pizza?pickup=active"
+                            class="order-btn" target="_blank">
+                            Order Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="card reveal">
+
+                    <img src="images/kebab-plate.jpeg" alt="Fish">
+
+                    <div class="card-content">
+
+                        <h4>Kebab Tallerken</h4>
+
+                        <p>Juicy grilled kebab served with fries, fresh salad, and flavorful sauce.</p>
+
+                        <a href="https://hauglipizza.no/placeorder/en/porder/1131/jafs-haugli-pizza?pickup=active"
+                            class="order-btn" target="_blank">
+                            Order Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="card reveal">
+
+                    <img src="images/rogan-josh-lam.jpeg" alt="Kebab">
+
+                    <div class="card-content">
+
+                        <h4>Roghan Josh Lam</h4>
+
+                        <p>Slow-cooked lamb in a rich, aromatic curry sauce with traditional spices.</p>
+
+                        <a href="https://hauglipizza.no/placeorder/en/porder/1131/jafs-haugli-pizza?pickup=active"
+                            class="order-btn" target="_blank">
+                            Order Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="full-menu reveal">
+
+                <a href="https://hauglipizza.no/placeorder/en/porder/1131/jafs-haugli-pizza?pickup=active" target="_blank">
+                    View Full Menu
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <div class="container">
+
+            <h2 class="section-title reveal">Contact Us</h2>
+
+            <div class="contact-wrapper">
+
+                <div class="contact-info reveal">
+
+                    <div class="contact-box">
+
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>Address</h4>
+
+                            <p>
+                                <a href="https://maps.google.com/?q=Storlinna+78+2760+Brandbu+Norway" target="_blank">
+                                    Storlinna 78<br>
+                                    2760 Brandbu, Norway
+                                </a>
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="contact-box">
+
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>Phone</h4>
+
+                            <p>
+                                <a href="tel:+4761335502">
+                                    +47 61 33 55 02
+                                </a>
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="contact-box">
+
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <div>
+
+                            <h4>Email</h4>
+
+                            <p>
+                                <a href="mailto:grillhub786@hotmail.com">
+                                    grillhub786@hotmail.com
+                                </a>
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="map reveal">
+
+                    <iframe src="https://www.google.com/maps?q=Storlinna%2078,%202760%20Brandbu,%20Norway&output=embed"
+                        allowfullscreen="" loading="lazy">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HOURS -->
+
+    <section class="hours">
+
+        <div class="container">
+
+            <h2 class="section-title reveal">Opening Hours</h2>
+
+            <div class="hours-card reveal">
+
+                <div class="hour-row" data-day="1">
+                    <span>Monday</span>
+                    <span>12:00 - 22:00</span>
+                </div>
+
+                <div class="hour-row" data-day="2">
+                    <span>Tuesday</span>
+                    <span>12:00 - 22:00</span>
+                </div>
+
+                <div class="hour-row" data-day="3">
+                    <span>Wednesday</span>
+                    <span>12:00 - 23:00</span>
+                </div>
+
+                <div class="hour-row" data-day="4">
+                    <span>Thursday</span>
+                    <span>12:00 - 23:00</span>
+                </div>
+
+                <div class="hour-row" data-day="5">
+                    <span>Friday</span>
+                    <span>12:00 - 23:00</span>
+                </div>
+
+                <div class="hour-row" data-day="6">
+                    <span>Saturday</span>
+                    <span>12:00 - 23:00</span>
+                </div>
+
+                <div class="hour-row" data-day="0">
+                    <span>Sunday</span>
+                    <span>12:00 - 22:00</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-col">
+
+                    <h4>Quick Links</h4>
+
+                    <a href="#home">Home</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#contact">Contact Us</a>
+
+                </div>
+
+                <div class="footer-col">
+
+                    <h4>Information</h4>
+
+                    <p>
+                        <a href="tel:+4761335502">
+                            +47 61 33 55 02
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="mailto:grillhub786@hotmail.com">
+                            grillhub786@hotmail.com
+                        </a>
+                    </p>
+
+                    <p>
+                        <a href="https://maps.google.com/?q=Storlinna+78+2760+Brandbu+Norway" target="_blank">
+                            Storlinna 78,<br>
+                            2760 Brandbu, Norway
+                        </a>
+                    </p>
+
+                </div>
+
+                <div class="footer-col">
+
+                    <h4>Download FOODSTED App</h4>
+
+                    <div class="store-buttons">
+
+                        <a href="https://apps.apple.com/us/app/foodsted/id1530698059" target="_blank">
+
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                                alt="App Store">
+
+                        </a>
+
+                        <a href="https://play.google.com/store/apps/details?id=com.foodsted.apps&hl=en&gl=US"
+                            target="_blank">
+
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                                alt="Google Play">
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="copyright">
+
+                © 2026 JAFS Haugli Pizza. All rights reserved. <br>
+
+                Powered by
+                <a href="https://www.foodsted.no" target="_blank">
+                    <span>FOODSTED</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script>
+
+        // MOBILE MENU
+
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // CLOSE MENU ON CLICK
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // SCROLL ANIMATION
+
+        const reveals = document.querySelectorAll('.reveal');
+
+        function revealSections() {
+
+            reveals.forEach(section => {
+
+                const windowHeight = window.innerHeight;
+                const revealTop = section.getBoundingClientRect().top;
+
+                if (revealTop < windowHeight - 100) {
+                    section.classList.add('active');
+                }
+
+            });
+
+        }
+
+        window.addEventListener('scroll', revealSections);
+
+        revealSections();
+
+        // AUTO HIGHLIGHT CURRENT DAY
+
+        const currentDay = new Date().getDay();
+
+        const hourRows = document.querySelectorAll('.hour-row');
+
+        hourRows.forEach(row => {
+
+            row.classList.remove('active');
+
+            if (Number(row.dataset.day) === currentDay) {
+                row.classList.add('active');
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>
